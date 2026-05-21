@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Obsidian KB"
+  short_description: "Use an Obsidian vault as Codex's durable personal KB."
+  default_prompt: "Use $personal-obsidian-kb to read or update my Obsidian vault as a durable, human-readable KB. Keep updates concise, dated, linked to evidence, and free of secrets."
